@@ -1,0 +1,25 @@
+{
+  "name": "sandbox-proto",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Protocol buffer definitions for the Sandbox gRPC service",
+  "scripts": {
+    "lint": "buf lint",
+    "breaking": "buf breaking --against .git#branch=main",
+    "push": "buf push"
+  },
+  "devDependencies": {
+    "@bufbuild/buf": "^1.47.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/harche/sandbox-server.git"
+  },
+  "license": "MIT",
+  "keywords": [
+    "grpc",
+    "protobuf",
+    "sandbox",
+    "code-execution"
+  ]
+}
